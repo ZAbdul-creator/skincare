@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    padding: 0; 
+}
+
+.body{
+ background: url(SC\ background.avif);
+ background-image: cover;
+ background-repeat: ;
+ height: 50vh;
+ padding-left: 100px;
+ justify-items: ;
+ padding-top: 150px;
+}
+
+.body h2{
+    font-size: 80px;
+    font-weight: 200;
+    color: white;
+}
+
+.body h4{
+    color: white;
+}
+
+.body button{
+    background-color: yellow;
+    height: 30px;
+    width: 100px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    
+}
+
+.top{
+   
+    display: flex;
+    background-image: cover; 
+    justify-content: space-between; 
+   background-size:;
+   background-repeat: ;
+}
+
+.top h3{
+    font-size: 30px;
+    margin: 20px;
+    font-weight: 600;
+    
+}
+
+.top ul{
+   list-style: none;
+    display: ;
+    display: flex;
+    padding: 0 20px;
+
+}
+
+.top a{
+    text-decoration: none;
+    
+}
+
+.top a li{
+    padding: 0 20px;
+}
+
+.middle{
+    display: flex;
+    justify-content: space-between;
+     
+}
+
+.middle h2{
+    font-size: 60px;
+    font-weight: 100;
+}
+
+.middle span{
+    display: flex;
+    font-size: 15px;
+}
+
+.middle span h4{
+    padding: 40px 20px;
+    
+}
+.imags{ 
+    background-color: bisque;
+    justify-content: space-evenly
+    
+}
+
+.imags span img{
+    margin: ;
+    padding: 0 10px;
+    height: 280px;
+    width: ;
+    
+   
+}
+
+.bottom{
+    justify-content: space-evenly;
+}
+
+.bottom button{
+    
+}
+
+@media (max-width: 768px) {
+  body {
+    background: lightgray;
+  }
+}
